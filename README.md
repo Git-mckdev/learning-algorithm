@@ -6,3 +6,6 @@
 
 - Heap Algorithm (/heap)
 1. 더 맵게 (HeapSolution1.java)
+
+- Sorting Algorithm (/sorting)
+1. K번째 수 (SortingSolution1.java)
