@@ -3,3 +3,6 @@
 
 - Stack Algorithm (/stack)
 1. 같은 숫자는 싫어 (StackSolution1.java)
+
+- Heap Algorithm (/heap)
+1. 더 맵게 (HeapSolution1.java)
