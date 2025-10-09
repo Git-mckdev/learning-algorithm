@@ -1,2 +1,5 @@
 - Hash Algorithm (/hash)
 1. 완주하지 못한 선수 (HashSolution1.java)
+
+- Stack Algorithm (/stack)
+1. 같은 숫자는 싫어 (StackSolution1.java)
