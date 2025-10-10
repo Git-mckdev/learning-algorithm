@@ -9,3 +9,6 @@
 
 - Sorting Algorithm (/sorting)
 1. K번째 수 (SortingSolution1.java)
+
+- Brute Force Algorithm (/bruteforce)
+1. 최소 직사각형 (BruteForceSolution1.java)
