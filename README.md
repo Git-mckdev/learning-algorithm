@@ -12,3 +12,6 @@
 
 - Brute Force Algorithm (/bruteforce)
 1. 최소 직사각형 (BruteForceSolution1.java)
+
+- Greedy Algorithm (/greedy)
+1. 체육복 (GreedySolution1.java)
