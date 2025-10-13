@@ -15,3 +15,6 @@
 
 - Greedy Algorithm (/greedy)
 1. 체육복 (GreedySolution1.java)
+
+- DP Algorithm (/dp)
+1. N으로 표현 (DPSolution1.java)
